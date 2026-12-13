@@ -5,14 +5,14 @@
     "working_resolution": "960x645",
     "proposals_found": 10,
     "detections_kept": 10,
-    "proposal_search_ms": 134.77,
-    "match_and_nms_ms": 7.32,
-    "total_latency_ms": 151.26
+    "proposal_search_ms": 141.98,
+    "match_and_nms_ms": 7.67,
+    "total_latency_ms": 158.69
   },
   "detections": [
     {
       "label": "Product_A",
-      "score": 0.988,
+      "score": 0.985,
       "bbox_xyxy": [
         164,
         153,
@@ -26,7 +26,7 @@
     },
     {
       "label": "Product_B",
-      "score": 0.985,
+      "score": 0.981,
       "bbox_xyxy": [
         495,
         595,
@@ -39,22 +39,8 @@
       ]
     },
     {
-      "label": "Product_B",
-      "score": 0.978,
-      "bbox_xyxy": [
-        987,
-        497,
-        1113,
-        624
-      ],
-      "center_px": [
-        1050.0,
-        560.7
-      ]
-    },
-    {
       "label": "Product_A",
-      "score": 0.977,
+      "score": 0.975,
       "bbox_xyxy": [
         453,
         132,
@@ -68,7 +54,21 @@
     },
     {
       "label": "Product_B",
-      "score": 0.977,
+      "score": 0.971,
+      "bbox_xyxy": [
+        987,
+        497,
+        1113,
+        624
+      ],
+      "center_px": [
+        1050.0,
+        560.7
+      ]
+    },
+    {
+      "label": "Product_B",
+      "score": 0.97,
       "bbox_xyxy": [
         443,
         383,
@@ -82,7 +82,7 @@
     },
     {
       "label": "Product_A",
-      "score": 0.973,
+      "score": 0.968,
       "bbox_xyxy": [
         896,
         167,
@@ -96,7 +96,7 @@
     },
     {
       "label": "Product_B",
-      "score": 0.969,
+      "score": 0.959,
       "bbox_xyxy": [
         148,
         573,
@@ -110,7 +110,7 @@
     },
     {
       "label": "Product_B",
-      "score": 0.962,
+      "score": 0.95,
       "bbox_xyxy": [
         685,
         165,
@@ -124,7 +124,7 @@
     },
     {
       "label": "Product_A",
-      "score": 0.946,
+      "score": 0.936,
       "bbox_xyxy": [
         304,
         373,
@@ -138,7 +138,7 @@
     },
     {
       "label": "Product_A",
-      "score": 0.943,
+      "score": 0.93,
       "bbox_xyxy": [
         763,
         557,

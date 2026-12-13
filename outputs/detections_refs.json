@@ -5,9 +5,9 @@
     "working_resolution": "960x645",
     "proposals_found": 10,
     "detections_kept": 10,
-    "proposal_search_ms": 31.18,
-    "match_and_nms_ms": 5.13,
-    "total_latency_ms": 150.37
+    "proposal_search_ms": 31.39,
+    "match_and_nms_ms": 5.2,
+    "total_latency_ms": 151.77
   },
   "detections": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "label": "Apple",
-      "score": 0.939,
+      "score": 0.942,
       "bbox_xyxy": [
         304,
         373,
@@ -40,7 +40,7 @@
     },
     {
       "label": "Orange",
-      "score": 0.933,
+      "score": 0.921,
       "bbox_xyxy": [
         148,
         573,
@@ -54,7 +54,7 @@
     },
     {
       "label": "Orange",
-      "score": 0.933,
+      "score": 0.92,
       "bbox_xyxy": [
         495,
         595,
@@ -68,7 +68,7 @@
     },
     {
       "label": "Apple",
-      "score": 0.924,
+      "score": 0.913,
       "bbox_xyxy": [
         164,
         153,
@@ -82,7 +82,7 @@
     },
     {
       "label": "Apple",
-      "score": 0.913,
+      "score": 0.902,
       "bbox_xyxy": [
         453,
         132,
@@ -96,21 +96,7 @@
     },
     {
       "label": "Orange",
-      "score": 0.896,
-      "bbox_xyxy": [
-        987,
-        497,
-        1113,
-        624
-      ],
-      "center_px": [
-        1050.0,
-        560.7
-      ]
-    },
-    {
-      "label": "Orange",
-      "score": 0.896,
+      "score": 0.871,
       "bbox_xyxy": [
         685,
         165,
@@ -123,8 +109,22 @@
       ]
     },
     {
+      "label": "Orange",
+      "score": 0.871,
+      "bbox_xyxy": [
+        987,
+        497,
+        1113,
+        624
+      ],
+      "center_px": [
+        1050.0,
+        560.7
+      ]
+    },
+    {
       "label": "Apple",
-      "score": 0.877,
+      "score": 0.853,
       "bbox_xyxy": [
         896,
         167,
@@ -138,7 +138,7 @@
     },
     {
       "label": "Apple",
-      "score": 0.84,
+      "score": 0.803,
       "bbox_xyxy": [
         763,
         557,

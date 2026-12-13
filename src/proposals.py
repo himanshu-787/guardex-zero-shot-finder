@@ -140,14 +140,8 @@ class ClassicalProposalSearcher:
             if solidity < self.min_solidity:
                 continue
 
-            perim = max(1.0, float(cv2.arcLength(cnt, True)))
-            circularity = float(min(1.0, (4.0 * np.pi * area) / (perim * perim)))
-            bx, by, bw, bh = cv2.boundingRect(cnt)
-            aspect_elongated = max(bw, bh) / max(1.0, float(min(bw, bh)))
-
             should_split = self.watershed_enabled and (
                 solidity < self.solidity_split_threshold
-                or (circularity < 0.72 and aspect_elongated >= 1.55)
                 or (len(solid_areas) >= 2 and area >= self.area_split_ratio * median_single_area)
             )
             if should_split:

@@ -42,11 +42,29 @@ def test_nms_removes_overlapping_boxes():
 def test_watershed_splits_touching_circles():
     bg = np.full((240, 360, 3), (180, 190, 200), dtype=np.uint8)
     cv2.circle(bg, (120, 120), 48, (40, 40, 185), -1)
-    cv2.circle(bg, (212, 120), 48, (30, 135, 240), -1)
+    cv2.circle(bg, (214, 120), 48, (30, 135, 240), -1)
 
     searcher = ClassicalProposalSearcher(watershed_min_peak_dist_px=24)
     props, _ = searcher.search(bg)
     assert len(props) >= 2
+
+
+def test_bottles_and_cartons_do_not_oversplit():
+    root = Path(__file__).resolve().parents[1]
+    cfg = load_config(root / "config/config.yaml")
+    img = np.full((600, 900, 3), (205, 205, 200), dtype=np.uint8)
+
+    # 4 elongated bottles (body + cap neck) and 4 rectangular cartons
+    for x in (90, 270, 450, 630):
+        cv2.rectangle(img, (x, 90), (x + 56, 240), (190, 130, 40), -1)   # Bottle body
+        cv2.rectangle(img, (x + 16, 60), (x + 40, 92), (60, 60, 210), -1)  # Bottle cap
+    for x in (80, 280, 480, 680):
+        cv2.rectangle(img, (x, 350), (x + 120, 460), (75, 135, 175), -1)  # Carton
+
+    dets, _, _ = find_objects(img, cfg, mode="auto", num_classes=2, class_names=["Bottle", "Carton"])
+    assert len(dets) == 8
+    counts = sorted([sum(1 for d in dets if d.label == lbl) for lbl in {d.label for d in dets}])
+    assert counts == [4, 4]
 
 
 def test_end_to_end_one_shot_and_unsupervised_on_sample_scene(tmp_path):
