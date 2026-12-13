@@ -1,0 +1,154 @@
+{
+  "stats": {
+    "mode": "unsupervised_cluster",
+    "input_resolution": "1280x860",
+    "working_resolution": "960x645",
+    "proposals_found": 10,
+    "detections_kept": 10,
+    "proposal_search_ms": 134.77,
+    "match_and_nms_ms": 7.32,
+    "total_latency_ms": 151.26
+  },
+  "detections": [
+    {
+      "label": "Product_A",
+      "score": 0.988,
+      "bbox_xyxy": [
+        164,
+        153,
+        297,
+        283
+      ],
+      "center_px": [
+        230.7,
+        218.0
+      ]
+    },
+    {
+      "label": "Product_B",
+      "score": 0.985,
+      "bbox_xyxy": [
+        495,
+        595,
+        625,
+        725
+      ],
+      "center_px": [
+        560.0,
+        660.0
+      ]
+    },
+    {
+      "label": "Product_B",
+      "score": 0.978,
+      "bbox_xyxy": [
+        987,
+        497,
+        1113,
+        624
+      ],
+      "center_px": [
+        1050.0,
+        560.7
+      ]
+    },
+    {
+      "label": "Product_A",
+      "score": 0.977,
+      "bbox_xyxy": [
+        453,
+        132,
+        577,
+        253
+      ],
+      "center_px": [
+        515.3,
+        192.7
+      ]
+    },
+    {
+      "label": "Product_B",
+      "score": 0.977,
+      "bbox_xyxy": [
+        443,
+        383,
+        568,
+        508
+      ],
+      "center_px": [
+        505.3,
+        445.3
+      ]
+    },
+    {
+      "label": "Product_A",
+      "score": 0.973,
+      "bbox_xyxy": [
+        896,
+        167,
+        1025,
+        291
+      ],
+      "center_px": [
+        960.7,
+        228.7
+      ]
+    },
+    {
+      "label": "Product_B",
+      "score": 0.969,
+      "bbox_xyxy": [
+        148,
+        573,
+        273,
+        697
+      ],
+      "center_px": [
+        210.7,
+        635.3
+      ]
+    },
+    {
+      "label": "Product_B",
+      "score": 0.962,
+      "bbox_xyxy": [
+        685,
+        165,
+        805,
+        285
+      ],
+      "center_px": [
+        745.3,
+        225.3
+      ]
+    },
+    {
+      "label": "Product_A",
+      "score": 0.946,
+      "bbox_xyxy": [
+        304,
+        373,
+        437,
+        504
+      ],
+      "center_px": [
+        370.7,
+        438.7
+      ]
+    },
+    {
+      "label": "Product_A",
+      "score": 0.943,
+      "bbox_xyxy": [
+        763,
+        557,
+        897,
+        689
+      ],
+      "center_px": [
+        830.0,
+        623.3
+      ]
+    }
+  ]
+}
