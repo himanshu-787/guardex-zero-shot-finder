@@ -44,7 +44,7 @@ def test_watershed_splits_touching_circles():
     cv2.circle(bg, (120, 120), 48, (40, 40, 185), -1)
     cv2.circle(bg, (214, 120), 48, (30, 135, 240), -1)
 
-    searcher = ClassicalProposalSearcher(watershed_min_peak_dist_px=24)
+    searcher = ClassicalProposalSearcher(watershed_min_peak_dist_px=24, solidity_split_threshold=0.90)
     props, _ = searcher.search(bg)
     assert len(props) >= 2
 
